@@ -1,0 +1,15 @@
+# yourtv.pl
+
+This is the most complete data source and includes all channels.
+
+Standard usage is 
+`yourtv.pl --region=<REGION-NUMBER> --output=<output xmltv filename>`
+
+To get a complete list of regions, use `yourtv.pl --help`
+
+Example:
+`yourtv.pl --region=94 --days=3 --output=out.xml --fvicons`
+* Get EPG data for region 94 (Melbourne)
+* Get EPG data for 3 days
+* save the EPG data to out.xml
+* Use icons from Freeview.com.au where possible
