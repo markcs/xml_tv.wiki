@@ -13,3 +13,12 @@ Example:
 * Get EPG data for 3 days
 * save the EPG data to out.xml
 * Use icons from Freeview.com.au where possible
+
+## The following Perl modules will have to be installed (if not already)
+* IO::Socket::SSL;
+* FURL (optional)
+* JSON;
+* DateTime;
+* XML::Writer;
+* URI;
+
