@@ -12,3 +12,8 @@ You will have to install the following perl modules (if not already installed)
 * LWP::UserAgent
 * XML::Writer
 * DateTime
+
+### Ubuntu
+You may need to install additional perl modules through apt.  The following perl modules may be required to be installed
+* libdatetime-perl
+* libxml-writer-perl
