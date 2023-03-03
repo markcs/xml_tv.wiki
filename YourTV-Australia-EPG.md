@@ -21,4 +21,10 @@ Example:
 * DateTime;
 * XML::Writer;
 * URI;
+* Config::Tiny
 
+## The following modules maybe installed automatically with the above, but if not you will also need to install them
+* LWP::UserAgent;
+* JSON::Parse;
+* XML::Simple;
+* HTML::TableExtract;
