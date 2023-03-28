@@ -61,3 +61,4 @@ days=<number of days in EPG. Max is 7>
 <new LCN number>=<region to copy data from>-<LCN to copy data from>
 ```
 
+[[au_epg-mappings]] contains some useful information that help with duplicate and extra channel information
